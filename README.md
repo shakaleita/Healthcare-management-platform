@@ -1,5 +1,11 @@
 # Healthcare Management Platform
 
+<!-- DS9-discovery -->
+**Healthcare management software in C# — source code, local demo and automated tests.**
+
+Healthcare administration, care task assignment, controlled workflow states and completion checks. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **A care task should be completed only through its permitted workflow.**
 
