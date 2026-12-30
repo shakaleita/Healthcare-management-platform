@@ -2,6 +2,10 @@
 
 # إدارة الرعاية الصحية
 
+
+![مخطط آلية عمل Healthcare Management](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [الشفرة المصدرية](https://github.com/shakaleita/Healthcare-management-platform) · [تحميل المشروع](https://github.com/shakaleita/Healthcare-management-platform/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Healthcare-management-platform/actions)
