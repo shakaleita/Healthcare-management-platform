@@ -1,5 +1,7 @@
 # Healthcare Management Platform
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Healthcare management software in C# — source code, local demo and automated tests.**
 
